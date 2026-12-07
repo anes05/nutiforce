@@ -169,7 +169,7 @@ p  { margin-bottom: 1rem; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 24px;
+  padding: 10px 24px;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -179,19 +179,12 @@ p  { margin-bottom: 1rem; }
   align-items: center;
   gap: 12px;
 }
-.site-logo img {
-  height: 50px;
+.logo-mark {
+  height: 52px;
   width: auto;
-}
-.logo-text {
-  font-size: 1.5rem;
-  font-weight: 900;
-  color: var(--color-white);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.logo-text span {
-  color: var(--color-cyan);
+  padding: 5px;
+  background: var(--color-white);
+  border-radius: 10px;
 }
 
 /* Navigation */
@@ -1002,7 +995,7 @@ p  { margin-bottom: 1rem; }
   margin: 0 auto;
   padding: 0 24px;
 }
-.footer-brand .logo-text { font-size: 1.3rem; margin-bottom: 12px; display: block; }
+.footer-brand .logo-mark--footer { height: 76px; padding: 8px; margin-bottom: 16px; }
 .footer-brand p { font-size: 0.88rem; line-height: 1.7; margin-bottom: 20px; }
 .footer-socials { display: flex; gap: 10px; }
 .social-btn {

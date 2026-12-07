@@ -143,6 +143,18 @@ p  { margin-bottom: 1rem; }
   background: var(--color-white);
   color: var(--color-purple);
 }
+.btn-whatsapp {
+  background: #25d366;
+  color: var(--color-white);
+  border-color: #25d366;
+}
+.btn-whatsapp:hover {
+  background: #1da851;
+  border-color: #1da851;
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(37,211,102,0.35);
+}
 .btn-yellow {
   background: var(--color-yellow);
   color: var(--color-dark);
